@@ -57,9 +57,10 @@ let db = {
     deemixPathRemote: '',
     deemixPathLocal: '',
     // Drop folders: tagged files that land here outside Songarr's own requests
-    // are moved into the library (see inbox.js).
+    // are moved into the library (see inbox.js). None by default: the importer
+    // moves files, so it only runs on folders someone chose.
     inboxEnabled: true,
-    inboxPaths: ['/storage/dls/deemix'],
+    inboxPaths: [],
     qualityRules: [] // array of { id, type, name, format, quality }
   }
 };

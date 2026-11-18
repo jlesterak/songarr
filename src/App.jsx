@@ -1647,7 +1647,7 @@ export default function App() {
                         <input
                           type="text"
                           className="input-text"
-                          placeholder="e.g. /storage/dls/deemix"
+                          placeholder="e.g. /downloads/deemix"
                           value={newInbox}
                           onChange={e => setNewInbox(e.target.value)}
                         />

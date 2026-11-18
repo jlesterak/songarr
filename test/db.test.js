@@ -33,6 +33,8 @@ test('init keeps stored settings and fills new defaults', () => {
   assert.equal(s.downloadPathRemote, '');
   assert.equal(s.libraryPath, process.env.SONGARR_MUSIC_DIR);
   assert.ok(fs.existsSync(process.env.SONGARR_MUSIC_DIR), 'library dir created');
+  // The importer moves files: a default inbox let test runs empty a real one.
+  assert.deepEqual(s.inboxPaths, []);
 });
 
 test('init resets interrupted downloads to wanted, leaves imported alone', () => {
